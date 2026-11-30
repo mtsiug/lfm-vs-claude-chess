@@ -1,7 +1,7 @@
 # versões usadas nas partidas de 29 e 30/11/2026
 chess==1.11.2
 anthropic==2.14.0
-torch==2.11.0
+torch==2.13.0
 transformers==5.4.0
 huggingface_hub==1.8.0
 # só para gerar o vídeo (video.py); também precisa do ffmpeg
