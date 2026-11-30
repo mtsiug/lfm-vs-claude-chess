@@ -55,6 +55,10 @@ cp .env.example .env
 python partida.py --model claude-opus-5-5
 ```
 
+`requirements.txt` pins torch 2.15.0 and transformers 5.24.1, which fix known security issues. The recorded games
+used torch 2.11.0 and transformers 5.4.0; with the newer transformers the LFM runs about 2x slower on a Mac
+(about 6 s per move) because its fast convolution kernel needs the optional `causal_conv1d` package.
+
 Options: `--model claude-sonnet-5-5|claude-opus-5-5`, `--claude-color white|black`, `--effort`, `--lfm-depth`,
 `--resume games/<folder>`. Claude's replies vary between runs, so a new game will not repeat these moves.
 
