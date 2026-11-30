@@ -259,7 +259,7 @@ const isClaude = p => p.player === "claude" || p.player === "sonnet";
 const api = p => p.claude || p.sonnet;
 const LFM_PARAMS = (M.lfm && M.lfm.params) || 230688512;
 const NAME = {claude: CLAUDE_NAME, lfm: "LFM2.5-230M"};
-const LOCAL = {mps: "runs locally on a Mac", cuda: "runs locally on a GPU", cpu: "runs locally on a CPU"};
+const LOCAL = {mps: "Runs locally on a Mac", cuda: "Runs locally on a GPU", cpu: "Runs locally on a CPU"};
 const who = p => isClaude(p) ? "claude" : "lfm";
 
 let cur = VIDEO ? 0 : P.length, playing = null, flipped = false;
@@ -298,7 +298,7 @@ function pbar(el, isWhite){
   const turn = (cur % 2 === 0) === isWhite && !(finished() && cur === P.length);
   const now = cur > 0 && who(P[cur - 1]) === side;
   const sub = side === "lfm"
-    ? `<span class="prm">${params(LFM_PARAMS)}</span><span class="loc">${LOCAL[M.lfm && M.lfm.device] || "runs locally"}</span>`
+    ? `<span class="prm">${params(LFM_PARAMS)}</span><span class="loc">${LOCAL[M.lfm && M.lfm.device] || "Runs locally"}</span>`
     : `<span class="prm">${params(CM.params ?? null)}</span>`;
   const cost = side === "lfm" ? "$0" : c ? usd(api(c).cost_usd) : "—";
   const lat = c ? `${nf(c.latency_s, side === "lfm" ? 2 : 1)} s` : "—";

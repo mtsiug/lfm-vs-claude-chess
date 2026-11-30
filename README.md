@@ -1,3 +1,16 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.png">
+  <img src=".github/assets/hero-light.png" width="100%" alt="A 230M model on a Mac checkmated Claude Opus 5.5 and Sonnet 5.5. LFM2.5-230M-Chess, running locally, won both games by checkmate; Claude cost $1.30 in total (Sonnet $0.32, Opus $0.98) and took 8.8 to 10.4 s per move against 2.2 s for the LFM. The picture: the final position of the Opus game, with the LFM's mate.">
+</picture>
+
+<br>
+
+<p align="center">
+  <a href="games/2026-11-30_0013_opus-brancas/video.mp4"><img alt="result: LFM 2-0 by checkmate" src="https://img.shields.io/badge/result-LFM%202--0%20by%20checkmate-506959?style=flat-square&labelColor=262323"></a>
+  <a href="#how-each-side-plays"><img alt="LFM2.5-230M: runs locally on a Mac" src="https://img.shields.io/badge/LFM2.5--230M-runs%20locally%20on%20a%20Mac-506959?style=flat-square&labelColor=262323"></a>
+  <a href="LICENSE"><img alt="license: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-506959?style=flat-square&labelColor=262323"></a>
+</p>
+
 # LFM2.5-230M vs Claude — chess
 
 A 230M-parameter chess model running locally on a Mac played one full game against Claude Sonnet 5.5 and one
