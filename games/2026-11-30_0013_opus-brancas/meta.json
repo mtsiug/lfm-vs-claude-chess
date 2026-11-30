@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-11-30T00:13:49",
+  "claude_color": "white",
+  "white": "Claude Opus 5.5",
+  "black": "LFM2.5-230M-Chess",
+  "claude": {
+    "model": "claude-opus-5-5",
+    "name": "Claude Opus 5.5",
+    "params": null,
+    "effort": "high",
+    "thinking": "adaptive",
+    "price_in_per_mtok": 4.0,
+    "price_out_per_mtok": 20.0
+  },
+  "lfm": {
+    "repo": "mlabonne/LFM2.5-230M-Chess",
+    "name": "LFM2.5-230M-Chess",
+    "params": 230688512,
+    "mode": "search depth 3, top 6 / root 12",
+    "device": "mps"
+  },
+  "status": "encerrada",
+  "result": "0-1",
+  "termination": "xeque-mate",
+  "finished_at": "2026-11-30T00:24:11"
+}

@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-11-29T23:45:50",
+  "sonnet_color": "white",
+  "white": "Claude Sonnet 5.5",
+  "black": "LFM2.5-230M-Chess",
+  "sonnet": {
+    "model": "claude-sonnet-5-5",
+    "effort": "high",
+    "thinking": "adaptive",
+    "price_in_per_mtok": 2.0,
+    "price_out_per_mtok": 10.0
+  },
+  "lfm": {
+    "repo": "mlabonne/LFM2.5-230M-Chess",
+    "mode": "search depth 3, top 6 / root 12",
+    "device": "mps"
+  },
+  "status": "encerrada",
+  "result": "0-1",
+  "termination": "xeque-mate",
+  "finished_at": "2026-11-29T23:51:30"
+}

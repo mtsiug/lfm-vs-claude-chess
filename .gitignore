@@ -1,0 +1,10 @@
+# segredos: nunca no git
+.env
+.env.*
+!.env.example
+# ambiente e caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
