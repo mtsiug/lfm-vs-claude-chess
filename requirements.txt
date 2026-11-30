@@ -2,7 +2,7 @@
 chess==1.11.2
 anthropic==2.14.0
 torch==2.11.0
-transformers==5.4.0
+transformers==5.10.1
 huggingface_hub==1.8.0
 # só para gerar o vídeo (video.py); também precisa do ffmpeg
 playwright==1.58.0
